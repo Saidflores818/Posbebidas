@@ -45,7 +45,7 @@ const DEFAULT_PRODUCTS = [
 
 
 ];
-
+// jeje cambios pruebas en git
 //limonadas: Blue curacao, Strawberry and Roses, Passion fruit, Mango, Cherry, Electric Mango, Pink Garden, Tropical Sunset
 // Contenido de funcionamiento.txt embebido en el código
 const DOCS = `PUNTO DE VENTA — BEBIDAS
