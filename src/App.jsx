@@ -15,17 +15,39 @@ const CAT = {
   'Smoothies':      { badge: 'bg-emerald-100 text-emerald-700 border-emerald-200', accent: 'text-emerald-600' },
   'Coctelería':     { badge: 'bg-violet-100 text-violet-700 border-violet-200', accent: 'text-violet-600' },
   'Limonadas':      { badge: 'bg-lime-100 text-lime-700 border-lime-200', accent: 'text-lime-600' },
-  'Limonadas 1lt':  { badge: 'bg-lime-100 text-lime-700 border-lime-200', accent: 'text-lime-600' },
+  'Limonadas 1lt':  { badge: 'bg-lime-100 text-lime-700 border-lime-200', accent: 'text-red-600' },
 };
 
 const DEFAULT_PRODUCTS = [
   { id: 1, name: 'Frappé Moka',         category: 'Frappés',         price: 65  },
-  { id: 2, name: 'Frappé Vainilla',     category: 'Frappés',         price: 65  },
-  { id: 3, name: 'Frappé Caramelo',     category: 'Frappés',         price: 65  },
-  { id: 4, name: 'Smoothie Strawberry',      category: 'Smoothies',       price: 65  },
-  
+  { id: 2, name: 'Frappé Chocolate Suizo',     category: 'Frappés',         price: 65  },
+  { id: 3, name: 'Frappé Cookies and Cream',     category: 'Frappés',         price: 65  },
+  { id: 4, name: 'Frappé de Strawberry Cream',         category: 'Frappés',       price: 65  },
+  { id: 5, name: 'Frappé de Taro',         category: 'Frappés',         price: 65  },
+  { id: 7, name: 'Smoothie Strawberry',      category: 'Smoothies',       price: 65  },
+  { id: 8, name: 'Smoothie Mango',           category: 'Smoothies',       price: 65  },
+  { id: 9, name: 'Smoothie Fresa',            category: 'Smoothies',       price: 65  },
+  { id: 10, name: 'Limonada de Blue curacao',     category: 'Limonadas',       price: 65  },
+  { id: 11, name: 'Limonada de Strawberry and Roses',     category: 'Limonadas',       price: 65  },
+  { id: 12, name: 'Limonada de Passion fruit',     category: 'Limonadas',       price: 65  },
+  { id: 13, name: 'Limonada de Mango',     category: 'Limonadas',       price: 65  },
+  { id: 14, name: 'Limonada de Cherry',     category: 'Limonadas',       price: 65  },
+  { id: 15, name: 'Limonada de Electric Mango',     category: 'Limonadas',       price: 65  },
+  { id: 16, name: 'Limonada de Pink Garden',     category: 'Limonadas',       price: 65  },
+  { id: 17, name: 'Limonada de Tropical Sunset',     category: 'Limonadas',       price: 65  },
+  { id: 18, name: 'Limonada de Blue curacao',     category: 'Limonadas 1lt',       price: 65  },
+  { id: 19, name: 'Limonada de Strawberry and Roses',     category: 'Limonadas 1lt',       price: 65  },
+  { id: 20, name: 'Limonada de Passion fruit',     category: 'Limonadas 1lt',       price: 65  },
+  { id: 21, name: 'Limonada de Mango',     category: 'Limonadas 1lt',       price: 65  },
+  { id: 22, name: 'Limonada de Cherry',     category: 'Limonadas 1lt',       price: 65  },
+  { id: 23, name: 'Limonada de Electric Mango',     category: 'Limonadas 1lt',       price: 65  },
+  { id: 24, name: 'Limonada de Pink Garden',     category: 'Limonadas 1lt',       price: 65  },
+  { id: 25, name: 'Limonada de Tropical Sunset',     category: 'Limonadas 1lt',       price: 65  },
+
+
 ];
 
+//limonadas: Blue curacao, Strawberry and Roses, Passion fruit, Mango, Cherry, Electric Mango, Pink Garden, Tropical Sunset
 // Contenido de funcionamiento.txt embebido en el código
 const DOCS = `PUNTO DE VENTA — BEBIDAS
 ========================
