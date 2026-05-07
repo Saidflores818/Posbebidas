@@ -11,7 +11,6 @@ const CATEGORIES = ['Frappés', 'Smoothies', 'Coctelería','Limonadas', 'Limonad
 
 const CAT = {
   'Frappés':        { badge: 'bg-amber-100 text-amber-700 border-amber-200',  accent: 'text-amber-600'  },
-  'Sodas Italianas':{ badge: 'bg-sky-100 text-sky-700 border-sky-200',        accent: 'text-sky-600'    },
   'Smoothies':      { badge: 'bg-emerald-100 text-emerald-700 border-emerald-200', accent: 'text-emerald-600' },
   'Coctelería':     { badge: 'bg-violet-100 text-violet-700 border-violet-200', accent: 'text-violet-600' },
   'Limonadas':      { badge: 'bg-lime-100 text-lime-700 border-lime-200', accent: 'text-lime-600' },
@@ -35,14 +34,14 @@ const DEFAULT_PRODUCTS = [
   { id: 15, name: 'Limonada de Electric Mango',     category: 'Limonadas',       price: 65  },
   { id: 16, name: 'Limonada de Pink Garden',     category: 'Limonadas',       price: 65  },
   { id: 17, name: 'Limonada de Tropical Sunset',     category: 'Limonadas',       price: 65  },
-  { id: 18, name: 'Limonada de Blue curacao',     category: 'Limonadas 1lt',       price: 65  },
-  { id: 19, name: 'Limonada de Strawberry and Roses',     category: 'Limonadas 1lt',       price: 65  },
-  { id: 20, name: 'Limonada de Passion fruit',     category: 'Limonadas 1lt',       price: 65  },
-  { id: 21, name: 'Limonada de Mango',     category: 'Limonadas 1lt',       price: 65  },
-  { id: 22, name: 'Limonada de Cherry',     category: 'Limonadas 1lt',       price: 65  },
-  { id: 23, name: 'Limonada de Electric Mango',     category: 'Limonadas 1lt',       price: 65  },
-  { id: 24, name: 'Limonada de Pink Garden',     category: 'Limonadas 1lt',       price: 65  },
-  { id: 25, name: 'Limonada de Tropical Sunset',     category: 'Limonadas 1lt',       price: 65  },
+  { id: 18, name: 'Limonada de Blue curacao',     category: 'Limonadas 1lt',       price: 90  },
+  { id: 19, name: 'Limonada de Strawberry and Roses',     category: 'Limonadas 1lt',       price: 90  },
+  { id: 20, name: 'Limonada de Passion fruit',     category: 'Limonadas 1lt',       price: 90  },
+  { id: 21, name: 'Limonada de Mango',     category: 'Limonadas 1lt',       price: 90  },
+  { id: 22, name: 'Limonada de Cherry',     category: 'Limonadas 1lt',       price: 90  },
+  { id: 23, name: 'Limonada de Electric Mango',     category: 'Limonadas 1lt',       price: 90  },
+  { id: 24, name: 'Limonada de Pink Garden',     category: 'Limonadas 1lt',       price: 90  },
+  { id: 25, name: 'Limonada de Tropical Sunset',     category: 'Limonadas 1lt',       price: 90  },
 
 
 ];
